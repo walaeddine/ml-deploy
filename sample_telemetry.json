@@ -1,0 +1,2906 @@
+[
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-01T05:17:39.535691",
+    "odometer": 121754999.77,
+    "fuelLevel": 92.15,
+    "totalRuntime": 8352011412.13,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-01T05:24:57.579984",
+    "odometer": 121759924.7,
+    "fuelLevel": 91.87,
+    "totalRuntime": 8352011850.18,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-01T05:35:22.430008",
+    "odometer": 121767695.44,
+    "fuelLevel": 91.51,
+    "totalRuntime": 8352012475.03,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-01T05:39:08.842372",
+    "odometer": 121767695.44,
+    "fuelLevel": 91.48,
+    "totalRuntime": 8352012701.44,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-01T05:46:13.093345",
+    "odometer": 121773480.71,
+    "fuelLevel": 91.22,
+    "totalRuntime": 8352013125.69,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-01T05:53:00.797640",
+    "odometer": 121778931.03,
+    "fuelLevel": 90.94,
+    "totalRuntime": 8352013533.39,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-01T06:00:57.414944",
+    "odometer": 121788732.86,
+    "fuelLevel": 90.27,
+    "totalRuntime": 8352014010.01,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-01T06:08:37.823700",
+    "odometer": 121788732.86,
+    "fuelLevel": 90.21,
+    "totalRuntime": 8352014470.42,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-01T06:17:04.774706",
+    "odometer": 121800272.3,
+    "fuelLevel": 89.7,
+    "totalRuntime": 8352014977.37,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-01T06:20:37.599329",
+    "odometer": 121800272.3,
+    "fuelLevel": 89.67,
+    "totalRuntime": 8352015190.2,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-01T06:27:37.684495",
+    "odometer": 121806744.38,
+    "fuelLevel": 89.33,
+    "totalRuntime": 8352015610.28,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-01T06:34:43.605185",
+    "odometer": 121812949.46,
+    "fuelLevel": 88.92,
+    "totalRuntime": 8352016036.2,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-01T06:40:30.595050",
+    "odometer": 121821261.09,
+    "fuelLevel": 88.37,
+    "totalRuntime": 8352016383.19,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-01T06:48:11.458183",
+    "odometer": 121826682.12,
+    "fuelLevel": 88.08,
+    "totalRuntime": 8352016844.05,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-01T06:55:35.184416",
+    "odometer": 121834796.81,
+    "fuelLevel": 87.51,
+    "totalRuntime": 8352017287.78,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-01T07:04:36.074036",
+    "odometer": 121834796.81,
+    "fuelLevel": 87.51,
+    "totalRuntime": 8352017287.78,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-01T07:13:34.645755",
+    "odometer": 121834796.81,
+    "fuelLevel": 87.43,
+    "totalRuntime": 8352017826.35,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-01T07:19:47.691755",
+    "odometer": 121839000.85,
+    "fuelLevel": 87.19,
+    "totalRuntime": 8352018199.4,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-01T07:27:44.904762",
+    "odometer": 121839000.85,
+    "fuelLevel": 87.19,
+    "totalRuntime": 8352018199.4,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-01T07:31:10.677672",
+    "odometer": 121844043.13,
+    "fuelLevel": 86.94,
+    "totalRuntime": 8352018405.17,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-01T07:39:24.624921",
+    "odometer": 121854010.06,
+    "fuelLevel": 86.47,
+    "totalRuntime": 8352018899.12,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-01T07:43:54.795406",
+    "odometer": 121857131.12,
+    "fuelLevel": 86.29,
+    "totalRuntime": 8352019169.29,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-01T08:28:41.878684",
+    "odometer": 121890776.82,
+    "fuelLevel": 84.37,
+    "totalRuntime": 8352021856.37,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-01T08:35:32.555849",
+    "odometer": 121890776.82,
+    "fuelLevel": 84.32,
+    "totalRuntime": 8352022267.05,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-01T08:42:44.209979",
+    "odometer": 121898333.18,
+    "fuelLevel": 83.79,
+    "totalRuntime": 8352022698.7,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-01T08:47:32.063499",
+    "odometer": 121898333.18,
+    "fuelLevel": 83.79,
+    "totalRuntime": 8352022698.7,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-01T08:56:19.057380",
+    "odometer": 121898333.18,
+    "fuelLevel": 83.79,
+    "totalRuntime": 8352022698.7,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-01T09:03:20.051768",
+    "odometer": 121907338.97,
+    "fuelLevel": 83.18,
+    "totalRuntime": 8352023119.7,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-01T09:10:20.212618",
+    "odometer": 121915006.39,
+    "fuelLevel": 82.78,
+    "totalRuntime": 8352023539.86,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-01T09:15:02.057862",
+    "odometer": 121915006.39,
+    "fuelLevel": 82.74,
+    "totalRuntime": 8352023821.7,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-01T09:21:35.861097",
+    "odometer": 121919783.25,
+    "fuelLevel": 82.49,
+    "totalRuntime": 8352024215.51,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-01T09:26:22.016409",
+    "odometer": 121919783.25,
+    "fuelLevel": 82.45,
+    "totalRuntime": 8352024501.66,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-01T09:30:58.987246",
+    "odometer": 121919783.25,
+    "fuelLevel": 82.41,
+    "totalRuntime": 8352024778.63,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-01T09:37:42.218465",
+    "odometer": 121919783.25,
+    "fuelLevel": 82.35,
+    "totalRuntime": 8352025181.86,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-01T09:42:56.978355",
+    "odometer": 121919783.25,
+    "fuelLevel": 82.31,
+    "totalRuntime": 8352025496.62,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-01T09:51:52.286797",
+    "odometer": 121931600.46,
+    "fuelLevel": 81.48,
+    "totalRuntime": 8352026031.93,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-01T10:28:44.799620",
+    "odometer": 121986405.18,
+    "fuelLevel": 79.04,
+    "totalRuntime": 8352028244.45,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-01T10:38:09.268535",
+    "odometer": 121997948.92,
+    "fuelLevel": 78.36,
+    "totalRuntime": 8352028808.92,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-01T10:45:04.857601",
+    "odometer": 122008274.76,
+    "fuelLevel": 77.88,
+    "totalRuntime": 8352029224.5,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-01T10:47:27.308445",
+    "odometer": 122008274.76,
+    "fuelLevel": 77.86,
+    "totalRuntime": 8352029366.95,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-01T10:53:26.349947",
+    "odometer": 122008274.76,
+    "fuelLevel": 77.81,
+    "totalRuntime": 8352029726.0,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-01T11:00:58.405844",
+    "odometer": 122016465.56,
+    "fuelLevel": 77.22,
+    "totalRuntime": 8352030178.05,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-01T11:07:32.803514",
+    "odometer": 122023274.63,
+    "fuelLevel": 76.83,
+    "totalRuntime": 8352030572.45,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-01T11:15:58.286890",
+    "odometer": 122032063.62,
+    "fuelLevel": 76.39,
+    "totalRuntime": 8352031077.93,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-01T11:20:44.998003",
+    "odometer": 122036688.2,
+    "fuelLevel": 76.17,
+    "totalRuntime": 8352031364.64,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-01T11:27:57.414121",
+    "odometer": 122044169.7,
+    "fuelLevel": 75.82,
+    "totalRuntime": 8352031797.06,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-01T11:35:48.945022",
+    "odometer": 122044169.7,
+    "fuelLevel": 75.75,
+    "totalRuntime": 8352032268.59,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-01T11:42:47.125440",
+    "odometer": 122044169.7,
+    "fuelLevel": 75.7,
+    "totalRuntime": 8352032686.77,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-01T11:50:58.672470",
+    "odometer": 122053227.31,
+    "fuelLevel": 75.3,
+    "totalRuntime": 8352033178.32,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-01T11:58:47.542859",
+    "odometer": 122063395.03,
+    "fuelLevel": 74.6,
+    "totalRuntime": 8352033647.19,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-01T12:06:53.884351",
+    "odometer": 122063395.03,
+    "fuelLevel": 74.53,
+    "totalRuntime": 8352034133.53,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-01T12:14:51.812127",
+    "odometer": 122070043.04,
+    "fuelLevel": 74.22,
+    "totalRuntime": 8352034611.46,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-01T12:41:14.668252",
+    "odometer": 122095947.44,
+    "fuelLevel": 73.07,
+    "totalRuntime": 8352036194.31,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-01T12:49:37.193856",
+    "odometer": 122104257.13,
+    "fuelLevel": 72.68,
+    "totalRuntime": 8352036696.84,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-01T12:57:45.277807",
+    "odometer": 122112454.8,
+    "fuelLevel": 72.11,
+    "totalRuntime": 8352037184.92,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-01T13:02:50.912959",
+    "odometer": 122119479.3,
+    "fuelLevel": 71.7,
+    "totalRuntime": 8352037490.56,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-01T13:11:36.655768",
+    "odometer": 122119479.3,
+    "fuelLevel": 71.63,
+    "totalRuntime": 8352038016.3,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-01T13:17:13.518230",
+    "odometer": 122127710.6,
+    "fuelLevel": 71.24,
+    "totalRuntime": 8352038353.16,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-01T13:25:54.176029",
+    "odometer": 122138424.75,
+    "fuelLevel": 70.62,
+    "totalRuntime": 8352038873.82,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-01T13:33:55.603341",
+    "odometer": 122145401.95,
+    "fuelLevel": 70.15,
+    "totalRuntime": 8352039355.25,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-02T07:05:48.446831",
+    "odometer": 122145401.95,
+    "fuelLevel": 70.13,
+    "totalRuntime": 8352039548.48,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-02T07:16:42.291146",
+    "odometer": 122153082.02,
+    "fuelLevel": 69.78,
+    "totalRuntime": 8352040202.33,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-02T07:24:47.903419",
+    "odometer": 122164902.17,
+    "fuelLevel": 69.0,
+    "totalRuntime": 8352040687.94,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-02T07:35:34.025582",
+    "odometer": 122178818.44,
+    "fuelLevel": 68.33,
+    "totalRuntime": 8352041334.06,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-02T07:41:13.522733",
+    "odometer": 122178818.44,
+    "fuelLevel": 68.28,
+    "totalRuntime": 8352041673.56,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-02T07:44:50.869701",
+    "odometer": 122182349.95,
+    "fuelLevel": 68.05,
+    "totalRuntime": 8352041890.91,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-02T08:09:35.480191",
+    "odometer": 122182349.95,
+    "fuelLevel": 67.83,
+    "totalRuntime": 8352043375.52,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-02T08:17:32.332039",
+    "odometer": 122187779.48,
+    "fuelLevel": 67.55,
+    "totalRuntime": 8352043852.37,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-02T08:29:11.262640",
+    "odometer": 122197277.29,
+    "fuelLevel": 66.91,
+    "totalRuntime": 8352044551.3,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-02T08:34:57.449860",
+    "odometer": 122197277.29,
+    "fuelLevel": 66.91,
+    "totalRuntime": 8352044551.3,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-02T09:10:55.063070",
+    "odometer": 122241385.73,
+    "fuelLevel": 63.84,
+    "totalRuntime": 8352046708.91,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-02T09:18:51.836909",
+    "odometer": 122246826.03,
+    "fuelLevel": 63.58,
+    "totalRuntime": 8352047185.69,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-02T09:28:48.828885",
+    "odometer": 122259472.07,
+    "fuelLevel": 62.94,
+    "totalRuntime": 8352047782.68,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-02T09:34:01.858596",
+    "odometer": 122264342.15,
+    "fuelLevel": 62.59,
+    "totalRuntime": 8352048095.71,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-02T09:42:26.202838",
+    "odometer": 122274441.21,
+    "fuelLevel": 61.9,
+    "totalRuntime": 8352048600.05,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-02T09:54:05.019758",
+    "odometer": 122274441.21,
+    "fuelLevel": 61.81,
+    "totalRuntime": 8352049298.87,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-02T10:01:48.316360",
+    "odometer": 122280184.05,
+    "fuelLevel": 61.5,
+    "totalRuntime": 8352049762.16,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-02T10:09:50.091494",
+    "odometer": 122290449.93,
+    "fuelLevel": 60.86,
+    "totalRuntime": 8352050243.94,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-02T10:15:07.032739",
+    "odometer": 122290449.93,
+    "fuelLevel": 60.81,
+    "totalRuntime": 8352050560.88,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-02T10:24:44.612578",
+    "odometer": 122300535.06,
+    "fuelLevel": 60.21,
+    "totalRuntime": 8352051138.46,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-02T10:31:19.437152",
+    "odometer": 122309025.38,
+    "fuelLevel": 59.77,
+    "totalRuntime": 8352051533.29,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-02T10:41:23.105027",
+    "odometer": 122316479.12,
+    "fuelLevel": 59.3,
+    "totalRuntime": 8352052136.95,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-02T10:49:56.372548",
+    "odometer": 122329123.83,
+    "fuelLevel": 58.63,
+    "totalRuntime": 8352052650.22,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-02T10:57:52.693634",
+    "odometer": 122338001.11,
+    "fuelLevel": 58.03,
+    "totalRuntime": 8352053126.54,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-02T11:05:18.170877",
+    "odometer": 122344751.31,
+    "fuelLevel": 57.58,
+    "totalRuntime": 8352053572.02,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-02T11:12:00.353161",
+    "odometer": 122352175.18,
+    "fuelLevel": 57.24,
+    "totalRuntime": 8352053974.2,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-02T11:18:51.251112",
+    "odometer": 122357087.34,
+    "fuelLevel": 56.91,
+    "totalRuntime": 8352054385.1,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-02T11:25:37.574240",
+    "odometer": 122363553.43,
+    "fuelLevel": 56.54,
+    "totalRuntime": 8352054791.42,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-02T11:30:28.715957",
+    "odometer": 122369709.78,
+    "fuelLevel": 56.22,
+    "totalRuntime": 8352055082.56,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-02T11:38:35.269288",
+    "odometer": 122377644.59,
+    "fuelLevel": 55.87,
+    "totalRuntime": 8352055569.12,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-02T11:43:43.744485",
+    "odometer": 122383322.66,
+    "fuelLevel": 55.54,
+    "totalRuntime": 8352055877.59,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-02T11:52:10.211883",
+    "odometer": 122393340.54,
+    "fuelLevel": 54.85,
+    "totalRuntime": 8352056384.06,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-02T11:57:36.724219",
+    "odometer": 122400810.23,
+    "fuelLevel": 54.49,
+    "totalRuntime": 8352056710.57,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-02T12:01:24.619171",
+    "odometer": 122405314.41,
+    "fuelLevel": 54.28,
+    "totalRuntime": 8352056938.47,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-02T12:05:43.112942",
+    "odometer": 122410332.54,
+    "fuelLevel": 53.94,
+    "totalRuntime": 8352057196.96,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-02T12:11:30.393066",
+    "odometer": 122410332.54,
+    "fuelLevel": 53.89,
+    "totalRuntime": 8352057544.24,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-02T12:18:51.304572",
+    "odometer": 122419460.46,
+    "fuelLevel": 53.27,
+    "totalRuntime": 8352057985.15,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-02T12:23:51.686709",
+    "odometer": 122423513.56,
+    "fuelLevel": 53.01,
+    "totalRuntime": 8352058285.54,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-02T12:27:37.560345",
+    "odometer": 122427958.29,
+    "fuelLevel": 52.78,
+    "totalRuntime": 8352058511.41,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-02T12:32:53.106504",
+    "odometer": 122427958.29,
+    "fuelLevel": 52.78,
+    "totalRuntime": 8352058511.41,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-02T12:38:57.085283",
+    "odometer": 122427958.29,
+    "fuelLevel": 52.72,
+    "totalRuntime": 8352058875.39,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-02T12:48:02.230477",
+    "odometer": 122427958.29,
+    "fuelLevel": 52.72,
+    "totalRuntime": 8352058875.39,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-02T12:53:50.861592",
+    "odometer": 122427958.29,
+    "fuelLevel": 52.72,
+    "totalRuntime": 8352058875.39,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-02T13:00:17.514685",
+    "odometer": 122427958.29,
+    "fuelLevel": 52.72,
+    "totalRuntime": 8352058875.39,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-02T13:09:47.526138",
+    "odometer": 122438097.59,
+    "fuelLevel": 52.02,
+    "totalRuntime": 8352059445.4,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-02T13:18:57.834760",
+    "odometer": 122449698.77,
+    "fuelLevel": 51.35,
+    "totalRuntime": 8352059995.71,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-02T13:27:51.077844",
+    "odometer": 122462547.78,
+    "fuelLevel": 50.69,
+    "totalRuntime": 8352060528.95,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-02T13:38:38.492849",
+    "odometer": 122470301.59,
+    "fuelLevel": 50.19,
+    "totalRuntime": 8352061176.37,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-02T13:47:50.061966",
+    "odometer": 122480968.65,
+    "fuelLevel": 49.49,
+    "totalRuntime": 8352061727.93,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-03T05:36:06.999404",
+    "odometer": 122480968.65,
+    "fuelLevel": 49.44,
+    "totalRuntime": 8352062099.43,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-03T05:43:58.798717",
+    "odometer": 122488222.99,
+    "fuelLevel": 48.94,
+    "totalRuntime": 8352062571.23,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-03T05:50:15.261619",
+    "odometer": 122497046.18,
+    "fuelLevel": 48.46,
+    "totalRuntime": 8352062947.7,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-03T05:56:41.544190",
+    "odometer": 122502220.57,
+    "fuelLevel": 92.0,
+    "totalRuntime": 8352063333.98,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-03T06:44:08.249074",
+    "odometer": 122570065.15,
+    "fuelLevel": 87.9,
+    "totalRuntime": 8352066180.68,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-03T06:52:40.968365",
+    "odometer": 122570065.15,
+    "fuelLevel": 87.83,
+    "totalRuntime": 8352066693.4,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-03T06:59:55.210391",
+    "odometer": 122578781.48,
+    "fuelLevel": 87.37,
+    "totalRuntime": 8352067127.64,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-03T07:05:55.097947",
+    "odometer": 122584499.13,
+    "fuelLevel": 87.0,
+    "totalRuntime": 8352067487.53,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-03T07:13:22.625572",
+    "odometer": 122584499.13,
+    "fuelLevel": 87.0,
+    "totalRuntime": 8352067487.53,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-03T07:18:33.941454",
+    "odometer": 122590278.8,
+    "fuelLevel": 86.65,
+    "totalRuntime": 8352067798.85,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-03T07:26:25.874518",
+    "odometer": 122601592.91,
+    "fuelLevel": 85.96,
+    "totalRuntime": 8352068270.78,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-03T07:30:27.371939",
+    "odometer": 122605355.55,
+    "fuelLevel": 85.77,
+    "totalRuntime": 8352068512.28,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-03T07:35:35.772431",
+    "odometer": 122608804.52,
+    "fuelLevel": 85.61,
+    "totalRuntime": 8352068820.68,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-03T07:40:33.435663",
+    "odometer": 122612304.0,
+    "fuelLevel": 85.42,
+    "totalRuntime": 8352069118.34,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-03T07:49:03.336906",
+    "odometer": 122621566.7,
+    "fuelLevel": 84.85,
+    "totalRuntime": 8352069628.24,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-03T07:56:39.914351",
+    "odometer": 122632517.3,
+    "fuelLevel": 84.2,
+    "totalRuntime": 8352070084.82,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-03T08:01:46.668639",
+    "odometer": 122636120.87,
+    "fuelLevel": 84.02,
+    "totalRuntime": 8352070391.57,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-03T08:07:45.958642",
+    "odometer": 122642065.86,
+    "fuelLevel": 83.68,
+    "totalRuntime": 8352070750.86,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-03T08:13:43.540875",
+    "odometer": 122642065.86,
+    "fuelLevel": 83.68,
+    "totalRuntime": 8352070750.86,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-03T08:21:52.118906",
+    "odometer": 122651269.34,
+    "fuelLevel": 83.19,
+    "totalRuntime": 8352071239.44,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-03T08:30:47.201042",
+    "odometer": 122660776.41,
+    "fuelLevel": 82.52,
+    "totalRuntime": 8352071774.52,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-03T08:39:00.606905",
+    "odometer": 122670676.88,
+    "fuelLevel": 81.99,
+    "totalRuntime": 8352072267.93,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-03T08:45:47.037538",
+    "odometer": 122679692.81,
+    "fuelLevel": 81.48,
+    "totalRuntime": 8352072674.36,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-03T08:51:06.358701",
+    "odometer": 122679692.81,
+    "fuelLevel": 81.48,
+    "totalRuntime": 8352072674.36,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-03T08:56:40.570586",
+    "odometer": 122685499.0,
+    "fuelLevel": 81.21,
+    "totalRuntime": 8352073008.57,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-03T09:01:33.552672",
+    "odometer": 122692234.63,
+    "fuelLevel": 80.77,
+    "totalRuntime": 8352073301.56,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-03T09:09:17.813325",
+    "odometer": 122697711.69,
+    "fuelLevel": 80.43,
+    "totalRuntime": 8352073765.82,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-03T10:00:46.404297",
+    "odometer": 122771618.43,
+    "fuelLevel": 76.17,
+    "totalRuntime": 8352076854.41,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-03T10:08:11.228987",
+    "odometer": 122777219.19,
+    "fuelLevel": 75.77,
+    "totalRuntime": 8352077299.23,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-03T10:14:09.798528",
+    "odometer": 122777219.19,
+    "fuelLevel": 75.72,
+    "totalRuntime": 8352077657.8,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-03T10:22:25.798564",
+    "odometer": 122786950.01,
+    "fuelLevel": 75.25,
+    "totalRuntime": 8352078153.8,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-03T10:27:50.950335",
+    "odometer": 122793502.92,
+    "fuelLevel": 74.87,
+    "totalRuntime": 8352078478.95,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-03T10:33:31.917889",
+    "odometer": 122798558.42,
+    "fuelLevel": 74.59,
+    "totalRuntime": 8352078819.92,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-03T10:39:03.034465",
+    "odometer": 122798558.42,
+    "fuelLevel": 74.54,
+    "totalRuntime": 8352079151.04,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-03T10:48:11.733878",
+    "odometer": 122805908.13,
+    "fuelLevel": 74.14,
+    "totalRuntime": 8352079699.74,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-03T10:54:15.504360",
+    "odometer": 122810317.21,
+    "fuelLevel": 73.89,
+    "totalRuntime": 8352080063.51,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-03T11:01:23.237098",
+    "odometer": 122820610.1,
+    "fuelLevel": 73.29,
+    "totalRuntime": 8352080491.24,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-03T11:06:03.517770",
+    "odometer": 122820610.1,
+    "fuelLevel": 73.25,
+    "totalRuntime": 8352080771.52,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-03T11:11:01.907020",
+    "odometer": 122826566.97,
+    "fuelLevel": 72.99,
+    "totalRuntime": 8352081069.91,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-03T11:15:05.120078",
+    "odometer": 122826566.97,
+    "fuelLevel": 72.99,
+    "totalRuntime": 8352081069.91,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-03T11:20:17.097672",
+    "odometer": 122832772.75,
+    "fuelLevel": 72.61,
+    "totalRuntime": 8352081381.89,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-03T11:26:42.405749",
+    "odometer": 122837668.02,
+    "fuelLevel": 72.28,
+    "totalRuntime": 8352081767.2,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-03T11:31:45.465435",
+    "odometer": 122843262.12,
+    "fuelLevel": 71.95,
+    "totalRuntime": 8352082070.25,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-03T11:38:35.038383",
+    "odometer": 122843262.12,
+    "fuelLevel": 71.89,
+    "totalRuntime": 8352082479.83,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-03T11:49:15.463280",
+    "odometer": 122854520.96,
+    "fuelLevel": 71.14,
+    "totalRuntime": 8352083120.25,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-03T11:54:56.794267",
+    "odometer": 122858638.87,
+    "fuelLevel": 70.92,
+    "totalRuntime": 8352083461.58,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-03T11:57:34.941311",
+    "odometer": 122862037.52,
+    "fuelLevel": 70.68,
+    "totalRuntime": 8352083619.73,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-03T12:03:16.128345",
+    "odometer": 122870416.42,
+    "fuelLevel": 70.18,
+    "totalRuntime": 8352083960.92,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-03T12:08:33.416598",
+    "odometer": 122875122.81,
+    "fuelLevel": 69.88,
+    "totalRuntime": 8352084278.21,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-03T12:15:23.559542",
+    "odometer": 122883310.91,
+    "fuelLevel": 69.39,
+    "totalRuntime": 8352084688.35,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-03T12:22:28.262758",
+    "odometer": 122889398.29,
+    "fuelLevel": 69.11,
+    "totalRuntime": 8352085113.05,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-03T12:33:54.635570",
+    "odometer": 122899140.15,
+    "fuelLevel": 68.51,
+    "totalRuntime": 8352085799.42,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-03T12:43:03.124675",
+    "odometer": 122912437.92,
+    "fuelLevel": 67.84,
+    "totalRuntime": 8352086347.91,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-03T12:47:50.328837",
+    "odometer": 122919578.0,
+    "fuelLevel": 67.42,
+    "totalRuntime": 8352086635.12,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-03T12:48:50.328837",
+    "odometer": 122920429.8,
+    "fuelLevel": 67.37,
+    "totalRuntime": 8352086695.12,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-03T12:53:25.880258",
+    "odometer": 122920429.8,
+    "fuelLevel": 67.37,
+    "totalRuntime": 8352086695.12,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-03T13:01:29.623323",
+    "odometer": 122931032.26,
+    "fuelLevel": 66.72,
+    "totalRuntime": 8352087178.86,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-03T13:10:04.803812",
+    "odometer": 122931032.26,
+    "fuelLevel": 66.64,
+    "totalRuntime": 8352087694.04,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-03T13:15:20.794176",
+    "odometer": 122938689.9,
+    "fuelLevel": 66.24,
+    "totalRuntime": 8352088010.03,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-03T13:22:06.009884",
+    "odometer": 122938689.9,
+    "fuelLevel": 66.18,
+    "totalRuntime": 8352088415.25,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-03T13:32:06.841152",
+    "odometer": 122949852.51,
+    "fuelLevel": 65.46,
+    "totalRuntime": 8352089016.08,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-03T13:39:01.909618",
+    "odometer": 122956174.05,
+    "fuelLevel": 65.04,
+    "totalRuntime": 8352089431.15,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-03T13:48:29.509984",
+    "odometer": 122956174.05,
+    "fuelLevel": 64.96,
+    "totalRuntime": 8352089998.75,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-03T13:56:16.834942",
+    "odometer": 122956174.05,
+    "fuelLevel": 64.9,
+    "totalRuntime": 8352090466.07,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-04T06:20:10.970988",
+    "odometer": 122956174.05,
+    "fuelLevel": 64.83,
+    "totalRuntime": 8352090998.28,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-04T06:28:33.883517",
+    "odometer": 122964193.71,
+    "fuelLevel": 64.37,
+    "totalRuntime": 8352091501.19,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-04T06:33:48.310171",
+    "odometer": 122964193.71,
+    "fuelLevel": 64.32,
+    "totalRuntime": 8352091815.62,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-04T06:38:29.833095",
+    "odometer": 122971145.75,
+    "fuelLevel": 63.89,
+    "totalRuntime": 8352092097.14,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-04T06:47:07.203290",
+    "odometer": 122978986.09,
+    "fuelLevel": 63.49,
+    "totalRuntime": 8352092614.51,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-04T06:51:20.462696",
+    "odometer": 122978986.09,
+    "fuelLevel": 63.46,
+    "totalRuntime": 8352092867.77,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-04T06:59:09.989742",
+    "odometer": 122986463.54,
+    "fuelLevel": 62.94,
+    "totalRuntime": 8352093337.3,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-04T07:03:38.237404",
+    "odometer": 122992137.39,
+    "fuelLevel": 62.62,
+    "totalRuntime": 8352093605.55,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-04T07:12:34.958226",
+    "odometer": 123001318.75,
+    "fuelLevel": 62.01,
+    "totalRuntime": 8352094142.27,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-04T07:17:58.799350",
+    "odometer": 123001318.75,
+    "fuelLevel": 61.96,
+    "totalRuntime": 8352094466.11,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-04T07:24:39.940035",
+    "odometer": 123007976.47,
+    "fuelLevel": 61.59,
+    "totalRuntime": 8352094867.25,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-04T07:32:17.080868",
+    "odometer": 123017062.61,
+    "fuelLevel": 60.98,
+    "totalRuntime": 8352095324.39,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-04T07:37:43.673053",
+    "odometer": 123023854.93,
+    "fuelLevel": 60.54,
+    "totalRuntime": 8352095650.98,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-04T07:45:25.728565",
+    "odometer": 123032033.39,
+    "fuelLevel": 59.96,
+    "totalRuntime": 8352096113.04,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-04T07:48:08.540620",
+    "odometer": 123034895.34,
+    "fuelLevel": 59.82,
+    "totalRuntime": 8352096275.85,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-04T07:55:18.470454",
+    "odometer": 123039690.51,
+    "fuelLevel": 59.6,
+    "totalRuntime": 8352096705.78,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-04T07:59:37.441939",
+    "odometer": 123042834.1,
+    "fuelLevel": 59.43,
+    "totalRuntime": 8352096964.75,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-04T08:08:03.148652",
+    "odometer": 123052794.72,
+    "fuelLevel": 58.8,
+    "totalRuntime": 8352097470.46,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-04T08:13:14.603227",
+    "odometer": 123056293.92,
+    "fuelLevel": 58.57,
+    "totalRuntime": 8352097781.91,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-04T08:17:39.799498",
+    "odometer": 123056293.92,
+    "fuelLevel": 58.57,
+    "totalRuntime": 8352097781.91,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-04T08:23:08.289903",
+    "odometer": 123060362.03,
+    "fuelLevel": 58.35,
+    "totalRuntime": 8352098110.4,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-04T08:31:09.552781",
+    "odometer": 123072359.52,
+    "fuelLevel": 57.59,
+    "totalRuntime": 8352098591.66,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-04T08:43:21.716768",
+    "odometer": 123089991.86,
+    "fuelLevel": 56.51,
+    "totalRuntime": 8352099323.83,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-04T08:49:57.006460",
+    "odometer": 123089991.86,
+    "fuelLevel": 56.51,
+    "totalRuntime": 8352099323.83,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-04T08:59:24.354401",
+    "odometer": 123103215.85,
+    "fuelLevel": 55.81,
+    "totalRuntime": 8352099891.18,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-04T09:03:44.170018",
+    "odometer": 123103215.85,
+    "fuelLevel": 55.78,
+    "totalRuntime": 8352100150.99,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-04T09:11:19.436950",
+    "odometer": 123108759.98,
+    "fuelLevel": 55.45,
+    "totalRuntime": 8352100606.26,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-04T09:18:31.493901",
+    "odometer": 123108759.98,
+    "fuelLevel": 55.45,
+    "totalRuntime": 8352100606.26,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-04T09:24:59.087904",
+    "odometer": 123116943.81,
+    "fuelLevel": 55.09,
+    "totalRuntime": 8352100993.85,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-04T09:32:14.046353",
+    "odometer": 123124192.7,
+    "fuelLevel": 54.75,
+    "totalRuntime": 8352101428.81,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-04T09:41:11.177306",
+    "odometer": 123136633.71,
+    "fuelLevel": 54.17,
+    "totalRuntime": 8352101965.94,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-04T09:51:28.439443",
+    "odometer": 123150681.6,
+    "fuelLevel": 53.25,
+    "totalRuntime": 8352102583.2,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-04T09:58:40.187872",
+    "odometer": 123158110.21,
+    "fuelLevel": 52.75,
+    "totalRuntime": 8352103014.95,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-04T10:08:49.667566",
+    "odometer": 123158110.21,
+    "fuelLevel": 52.67,
+    "totalRuntime": 8352103624.43,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-04T10:51:12.106059",
+    "odometer": 123198246.58,
+    "fuelLevel": 50.67,
+    "totalRuntime": 8352106166.87,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-04T10:56:58.428751",
+    "odometer": 123202589.97,
+    "fuelLevel": 50.43,
+    "totalRuntime": 8352106513.19,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-04T11:02:41.525760",
+    "odometer": 123202589.97,
+    "fuelLevel": 50.38,
+    "totalRuntime": 8352106856.29,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-04T11:10:00.741215",
+    "odometer": 123202589.97,
+    "fuelLevel": 50.32,
+    "totalRuntime": 8352107295.51,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-04T11:15:24.040994",
+    "odometer": 123210108.39,
+    "fuelLevel": 49.89,
+    "totalRuntime": 8352107618.81,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-04T11:18:24.221188",
+    "odometer": 123210108.39,
+    "fuelLevel": 49.87,
+    "totalRuntime": 8352107798.99,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-04T11:21:22.732193",
+    "odometer": 123214461.43,
+    "fuelLevel": 49.64,
+    "totalRuntime": 8352107977.5,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-04T11:29:10.681945",
+    "odometer": 123222661.0,
+    "fuelLevel": 49.14,
+    "totalRuntime": 8352108445.45,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-04T11:37:18.733702",
+    "odometer": 123229301.49,
+    "fuelLevel": 48.72,
+    "totalRuntime": 8352108933.5,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-04T11:45:07.382375",
+    "odometer": 123229301.49,
+    "fuelLevel": 48.67,
+    "totalRuntime": 8352109402.15,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-04T12:43:26.008004",
+    "odometer": 123229301.49,
+    "fuelLevel": 48.23,
+    "totalRuntime": 8352112900.77,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-04T12:49:43.740624",
+    "odometer": 123234214.61,
+    "fuelLevel": 99.44,
+    "totalRuntime": 8352113278.51,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-05T05:36:41.783585",
+    "odometer": 123241123.82,
+    "fuelLevel": 99.01,
+    "totalRuntime": 8352113651.69,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-05T05:43:47.050100",
+    "odometer": 123248403.09,
+    "fuelLevel": 98.59,
+    "totalRuntime": 8352114076.96,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-05T05:46:50.833771",
+    "odometer": 123252025.69,
+    "fuelLevel": 98.36,
+    "totalRuntime": 8352114260.74,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-05T05:57:47.740481",
+    "odometer": 123263579.5,
+    "fuelLevel": 97.61,
+    "totalRuntime": 8352114917.65,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-05T06:02:15.962942",
+    "odometer": 123263579.5,
+    "fuelLevel": 97.58,
+    "totalRuntime": 8352115185.87,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-05T06:10:58.642209",
+    "odometer": 123263579.5,
+    "fuelLevel": 97.51,
+    "totalRuntime": 8352115708.55,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-05T06:36:28.588489",
+    "odometer": 123281718.18,
+    "fuelLevel": 96.37,
+    "totalRuntime": 8352117238.5,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-05T06:44:52.269853",
+    "odometer": 123281718.18,
+    "fuelLevel": 96.3,
+    "totalRuntime": 8352117742.18,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-05T06:53:18.388374",
+    "odometer": 123281718.18,
+    "fuelLevel": 96.22,
+    "totalRuntime": 8352118248.3,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-05T07:02:21.239537",
+    "odometer": 123292171.01,
+    "fuelLevel": 95.71,
+    "totalRuntime": 8352118791.15,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-05T07:08:35.665847",
+    "odometer": 123296938.72,
+    "fuelLevel": 95.38,
+    "totalRuntime": 8352119165.58,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-05T07:17:29.635078",
+    "odometer": 123296938.72,
+    "fuelLevel": 95.31,
+    "totalRuntime": 8352119699.54,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-05T07:23:53.467063",
+    "odometer": 123301447.64,
+    "fuelLevel": 95.03,
+    "totalRuntime": 8352120083.38,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-05T07:30:29.785714",
+    "odometer": 123310524.14,
+    "fuelLevel": 94.52,
+    "totalRuntime": 8352120479.7,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-05T07:37:36.349821",
+    "odometer": 123310524.14,
+    "fuelLevel": 94.46,
+    "totalRuntime": 8352120906.26,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-05T07:44:19.810073",
+    "odometer": 123319287.77,
+    "fuelLevel": 93.97,
+    "totalRuntime": 8352121309.72,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-05T07:50:02.211208",
+    "odometer": 123319287.77,
+    "fuelLevel": 93.93,
+    "totalRuntime": 8352121652.12,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-05T07:56:59.593808",
+    "odometer": 123324165.78,
+    "fuelLevel": 93.71,
+    "totalRuntime": 8352122069.5,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-05T08:00:23.618321",
+    "odometer": 123328879.27,
+    "fuelLevel": 93.38,
+    "totalRuntime": 8352122273.53,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-05T08:08:21.670676",
+    "odometer": 123335876.61,
+    "fuelLevel": 92.98,
+    "totalRuntime": 8352122751.58,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-05T08:14:43.786404",
+    "odometer": 123341702.39,
+    "fuelLevel": 92.66,
+    "totalRuntime": 8352123133.7,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-05T08:19:48.000453",
+    "odometer": 123341702.39,
+    "fuelLevel": 92.66,
+    "totalRuntime": 8352123133.7,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-05T08:23:40.259563",
+    "odometer": 123346717.26,
+    "fuelLevel": 92.44,
+    "totalRuntime": 8352123365.95,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-05T08:30:40.743639",
+    "odometer": 123353350.75,
+    "fuelLevel": 91.99,
+    "totalRuntime": 8352123786.44,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-05T08:36:03.803914",
+    "odometer": 123357548.32,
+    "fuelLevel": 91.77,
+    "totalRuntime": 8352124109.5,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-05T08:42:54.601902",
+    "odometer": 123357548.32,
+    "fuelLevel": 91.77,
+    "totalRuntime": 8352124109.5,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-05T08:48:15.875958",
+    "odometer": 123363718.65,
+    "fuelLevel": 91.48,
+    "totalRuntime": 8352124430.77,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-05T08:55:55.567329",
+    "odometer": 123363718.65,
+    "fuelLevel": 91.41,
+    "totalRuntime": 8352124890.46,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-05T09:01:50.019160",
+    "odometer": 123369334.98,
+    "fuelLevel": 91.09,
+    "totalRuntime": 8352125244.92,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-05T09:07:45.428116",
+    "odometer": 123377968.06,
+    "fuelLevel": 90.61,
+    "totalRuntime": 8352125600.33,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-05T09:12:58.241448",
+    "odometer": 123382149.64,
+    "fuelLevel": 90.39,
+    "totalRuntime": 8352125913.14,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-05T09:19:02.378623",
+    "odometer": 123382149.64,
+    "fuelLevel": 90.35,
+    "totalRuntime": 8352126277.28,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-05T09:25:24.295902",
+    "odometer": 123382149.64,
+    "fuelLevel": 90.29,
+    "totalRuntime": 8352126659.19,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-05T09:30:48.253213",
+    "odometer": 123389731.55,
+    "fuelLevel": 89.79,
+    "totalRuntime": 8352126983.15,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-05T09:40:23.635713",
+    "odometer": 123401963.77,
+    "fuelLevel": 88.93,
+    "totalRuntime": 8352127558.53,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-05T09:47:38.899660",
+    "odometer": 123410213.44,
+    "fuelLevel": 88.36,
+    "totalRuntime": 8352127993.8,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-05T09:57:13.808342",
+    "odometer": 123418969.88,
+    "fuelLevel": 87.79,
+    "totalRuntime": 8352128568.71,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-05T10:03:14.378950",
+    "odometer": 123426124.73,
+    "fuelLevel": 87.31,
+    "totalRuntime": 8352128929.28,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-05T10:05:15.656881",
+    "odometer": 123428090.79,
+    "fuelLevel": 87.22,
+    "totalRuntime": 8352129050.55,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-05T10:13:59.612611",
+    "odometer": 123435278.41,
+    "fuelLevel": 86.72,
+    "totalRuntime": 8352129574.51,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-05T11:09:22.730424",
+    "odometer": 123491817.69,
+    "fuelLevel": 83.36,
+    "totalRuntime": 8352132897.63,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-05T11:16:51.150237",
+    "odometer": 123491817.69,
+    "fuelLevel": 83.36,
+    "totalRuntime": 8352132897.63,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-05T11:22:17.244359",
+    "odometer": 123498819.93,
+    "fuelLevel": 82.98,
+    "totalRuntime": 8352133223.72,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-05T11:28:08.288113",
+    "odometer": 123498819.93,
+    "fuelLevel": 82.98,
+    "totalRuntime": 8352133223.72,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-05T11:34:35.999881",
+    "odometer": 123503276.57,
+    "fuelLevel": 82.73,
+    "totalRuntime": 8352133611.43,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-05T11:43:17.545543",
+    "odometer": 123503276.57,
+    "fuelLevel": 82.66,
+    "totalRuntime": 8352134132.98,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-05T11:50:38.967094",
+    "odometer": 123510861.86,
+    "fuelLevel": 82.15,
+    "totalRuntime": 8352134574.4,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-05T11:58:10.311073",
+    "odometer": 123517277.69,
+    "fuelLevel": 81.78,
+    "totalRuntime": 8352135025.74,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-05T12:05:08.513150",
+    "odometer": 123523083.18,
+    "fuelLevel": 81.47,
+    "totalRuntime": 8352135443.95,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-05T12:08:52.712285",
+    "odometer": 123526942.53,
+    "fuelLevel": 81.29,
+    "totalRuntime": 8352135668.15,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-05T12:17:14.881094",
+    "odometer": 123533179.38,
+    "fuelLevel": 81.01,
+    "totalRuntime": 8352136170.31,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-05T12:26:34.564160",
+    "odometer": 123533179.38,
+    "fuelLevel": 80.92,
+    "totalRuntime": 8352136730.0,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-05T12:29:01.919524",
+    "odometer": 123536249.04,
+    "fuelLevel": 80.71,
+    "totalRuntime": 8352136877.35,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-05T12:36:07.068910",
+    "odometer": 123543413.62,
+    "fuelLevel": 80.37,
+    "totalRuntime": 8352137302.5,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-05T12:41:02.700057",
+    "odometer": 123549322.59,
+    "fuelLevel": 80.04,
+    "totalRuntime": 8352137598.13,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-05T12:44:08.471915",
+    "odometer": 123552839.68,
+    "fuelLevel": 79.85,
+    "totalRuntime": 8352137783.91,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-05T12:53:06.788326",
+    "odometer": 123565270.66,
+    "fuelLevel": 79.17,
+    "totalRuntime": 8352138322.22,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-05T12:59:36.239596",
+    "odometer": 123574751.39,
+    "fuelLevel": 78.68,
+    "totalRuntime": 8352138711.67,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-05T13:07:03.934798",
+    "odometer": 123574751.39,
+    "fuelLevel": 78.63,
+    "totalRuntime": 8352139159.37,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-05T13:17:06.249755",
+    "odometer": 123574751.39,
+    "fuelLevel": 78.63,
+    "totalRuntime": 8352139159.37,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-05T13:22:02.435645",
+    "odometer": 123578793.7,
+    "fuelLevel": 78.34,
+    "totalRuntime": 8352139455.55,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-05T13:30:07.341526",
+    "odometer": 123586266.23,
+    "fuelLevel": 77.97,
+    "totalRuntime": 8352139940.46,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-05T13:37:17.035122",
+    "odometer": 123594373.99,
+    "fuelLevel": 77.42,
+    "totalRuntime": 8352140370.15,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-05T13:44:18.682637",
+    "odometer": 123602697.97,
+    "fuelLevel": 76.92,
+    "totalRuntime": 8352140791.8,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-05T13:46:26.120571",
+    "odometer": 123602697.97,
+    "fuelLevel": 76.9,
+    "totalRuntime": 8352140919.24,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-05T13:53:59.988677",
+    "odometer": 123602697.97,
+    "fuelLevel": 76.84,
+    "totalRuntime": 8352141373.11,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-05T13:58:38.075281",
+    "odometer": 123609479.53,
+    "fuelLevel": 76.52,
+    "totalRuntime": 8352141651.19,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-05T14:07:02.452330",
+    "odometer": 123609479.53,
+    "fuelLevel": 76.44,
+    "totalRuntime": 8352142155.57,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-05T14:16:39.188425",
+    "odometer": 123616808.18,
+    "fuelLevel": 76.03,
+    "totalRuntime": 8352142732.31,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-05T14:27:41.074915",
+    "odometer": 123626425.28,
+    "fuelLevel": 75.44,
+    "totalRuntime": 8352143394.19,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-05T14:29:37.359115",
+    "odometer": 123626425.28,
+    "fuelLevel": 75.42,
+    "totalRuntime": 8352143510.48,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-05T14:38:25.012187",
+    "odometer": 123634362.58,
+    "fuelLevel": 75.06,
+    "totalRuntime": 8352144038.13,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-05T14:46:50.707489",
+    "odometer": 123644450.76,
+    "fuelLevel": 74.55,
+    "totalRuntime": 8352144543.83,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-05T14:57:57.626960",
+    "odometer": 123658916.36,
+    "fuelLevel": 73.6,
+    "totalRuntime": 8352145210.75,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-05T15:08:08.084425",
+    "odometer": 123668702.49,
+    "fuelLevel": 72.98,
+    "totalRuntime": 8352145821.2,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-05T15:12:30.225363",
+    "odometer": 123672218.93,
+    "fuelLevel": 72.75,
+    "totalRuntime": 8352146083.34,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-05T15:18:37.168335",
+    "odometer": 123672218.93,
+    "fuelLevel": 72.7,
+    "totalRuntime": 8352146450.29,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-05T15:23:19.011294",
+    "odometer": 123676605.35,
+    "fuelLevel": 72.47,
+    "totalRuntime": 8352146732.13,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-05T15:26:25.005443",
+    "odometer": 123679110.65,
+    "fuelLevel": 72.33,
+    "totalRuntime": 8352146918.12,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-05T15:34:56.652511",
+    "odometer": 123686941.32,
+    "fuelLevel": 71.78,
+    "totalRuntime": 8352147429.77,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-05T15:42:44.132243",
+    "odometer": 123686941.32,
+    "fuelLevel": 71.72,
+    "totalRuntime": 8352147897.25,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-05T15:52:14.364850",
+    "odometer": 123696047.71,
+    "fuelLevel": 71.09,
+    "totalRuntime": 8352148467.48,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-05T16:00:24.650463",
+    "odometer": 123707214.78,
+    "fuelLevel": 70.39,
+    "totalRuntime": 8352148957.77,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-06T06:43:23.839283",
+    "odometer": 123715156.82,
+    "fuelLevel": 70.01,
+    "totalRuntime": 8352149419.13,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-06T06:47:04.067798",
+    "odometer": 123715156.82,
+    "fuelLevel": 70.01,
+    "totalRuntime": 8352149419.13,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-06T06:50:44.523153",
+    "odometer": 123715156.82,
+    "fuelLevel": 69.98,
+    "totalRuntime": 8352149639.59,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-06T06:57:53.201135",
+    "odometer": 123721296.64,
+    "fuelLevel": 69.64,
+    "totalRuntime": 8352150068.27,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-06T07:04:08.405528",
+    "odometer": 123725781.48,
+    "fuelLevel": 69.33,
+    "totalRuntime": 8352150443.47,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-06T07:11:40.634503",
+    "odometer": 123732697.05,
+    "fuelLevel": 69.0,
+    "totalRuntime": 8352150895.7,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-06T07:21:56.237050",
+    "odometer": 123746442.56,
+    "fuelLevel": 68.15,
+    "totalRuntime": 8352151511.3,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-06T07:29:44.353094",
+    "odometer": 123751882.89,
+    "fuelLevel": 67.88,
+    "totalRuntime": 8352151979.42,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-06T07:41:04.832797",
+    "odometer": 123768769.12,
+    "fuelLevel": 67.0,
+    "totalRuntime": 8352152659.9,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-06T07:50:23.816199",
+    "odometer": 123779508.77,
+    "fuelLevel": 66.36,
+    "totalRuntime": 8352153218.88,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-06T07:58:05.527618",
+    "odometer": 123790001.07,
+    "fuelLevel": 65.82,
+    "totalRuntime": 8352153680.59,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-06T08:06:54.459769",
+    "odometer": 123790001.07,
+    "fuelLevel": 65.74,
+    "totalRuntime": 8352154209.52,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-06T08:15:16.132656",
+    "odometer": 123798279.82,
+    "fuelLevel": 65.36,
+    "totalRuntime": 8352154711.2,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-06T08:22:24.890661",
+    "odometer": 123804831.57,
+    "fuelLevel": 64.95,
+    "totalRuntime": 8352155139.96,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-06T08:30:40.763039",
+    "odometer": 123813204.65,
+    "fuelLevel": 64.38,
+    "totalRuntime": 8352155635.83,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-06T08:36:42.090328",
+    "odometer": 123821973.67,
+    "fuelLevel": 63.81,
+    "totalRuntime": 8352155997.16,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-06T08:38:52.763725",
+    "odometer": 123824375.14,
+    "fuelLevel": 63.7,
+    "totalRuntime": 8352156127.83,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-06T08:43:43.365632",
+    "odometer": 123824375.14,
+    "fuelLevel": 63.65,
+    "totalRuntime": 8352156418.43,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-06T08:49:42.422333",
+    "odometer": 123833252.09,
+    "fuelLevel": 63.16,
+    "totalRuntime": 8352156777.49,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-06T08:54:55.159178",
+    "odometer": 123833252.09,
+    "fuelLevel": 63.12,
+    "totalRuntime": 8352157090.22,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-06T08:57:26.453876",
+    "odometer": 123837017.96,
+    "fuelLevel": 62.94,
+    "totalRuntime": 8352157241.52,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-06T09:06:15.301389",
+    "odometer": 123837017.96,
+    "fuelLevel": 62.86,
+    "totalRuntime": 8352157770.37,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-06T09:14:59.650931",
+    "odometer": 123844411.04,
+    "fuelLevel": 62.43,
+    "totalRuntime": 8352158294.72,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-06T09:23:38.975724",
+    "odometer": 123844411.04,
+    "fuelLevel": 62.36,
+    "totalRuntime": 8352158814.04,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-06T09:31:31.852823",
+    "odometer": 123850315.25,
+    "fuelLevel": 62.07,
+    "totalRuntime": 8352159286.92,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-06T10:19:00.709041",
+    "odometer": 123850315.25,
+    "fuelLevel": 62.07,
+    "totalRuntime": 8352159286.92,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-06T10:27:06.341741",
+    "odometer": 123857038.86,
+    "fuelLevel": 61.65,
+    "totalRuntime": 8352159772.55,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-06T10:29:12.982452",
+    "odometer": 123857038.86,
+    "fuelLevel": 61.63,
+    "totalRuntime": 8352159899.19,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-06T10:42:50.741736",
+    "odometer": 123857038.86,
+    "fuelLevel": 61.63,
+    "totalRuntime": 8352159899.19,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-06T10:49:44.043245",
+    "odometer": 123857038.86,
+    "fuelLevel": 61.57,
+    "totalRuntime": 8352160312.49,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-06T10:54:59.385377",
+    "odometer": 123860939.81,
+    "fuelLevel": 61.35,
+    "totalRuntime": 8352160627.84,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-06T11:02:20.716740",
+    "odometer": 123866537.85,
+    "fuelLevel": 60.98,
+    "totalRuntime": 8352161069.17,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-06T11:08:57.851130",
+    "odometer": 123866537.85,
+    "fuelLevel": 60.98,
+    "totalRuntime": 8352161069.17,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-06T11:14:53.000918",
+    "odometer": 123870821.92,
+    "fuelLevel": 60.77,
+    "totalRuntime": 8352161424.32,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-06T11:25:42.630049",
+    "odometer": 123870821.92,
+    "fuelLevel": 60.77,
+    "totalRuntime": 8352161424.32,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-06T11:34:31.285011",
+    "odometer": 123870821.92,
+    "fuelLevel": 60.77,
+    "totalRuntime": 8352161424.32,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-06T11:46:14.978214",
+    "odometer": 123870821.92,
+    "fuelLevel": 60.77,
+    "totalRuntime": 8352161424.32,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-06T11:52:02.724850",
+    "odometer": 123876834.97,
+    "fuelLevel": 60.5,
+    "totalRuntime": 8352161772.06,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-06T11:56:40.013001",
+    "odometer": 123882329.63,
+    "fuelLevel": 60.25,
+    "totalRuntime": 8352162049.35,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-06T12:03:45.885601",
+    "odometer": 123882329.63,
+    "fuelLevel": 60.19,
+    "totalRuntime": 8352162475.22,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-06T12:07:37.970340",
+    "odometer": 123885340.37,
+    "fuelLevel": 59.99,
+    "totalRuntime": 8352162707.31,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-06T12:17:04.390196",
+    "odometer": 123895608.58,
+    "fuelLevel": 59.42,
+    "totalRuntime": 8352163273.73,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-06T12:24:12.917032",
+    "odometer": 123895608.58,
+    "fuelLevel": 59.35,
+    "totalRuntime": 8352163702.25,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-06T12:44:51.454337",
+    "odometer": 123916050.01,
+    "fuelLevel": 58.18,
+    "totalRuntime": 8352164940.79,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-06T12:55:34.760685",
+    "odometer": 123916050.01,
+    "fuelLevel": 58.18,
+    "totalRuntime": 8352164940.79,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-06T13:15:22.462165",
+    "odometer": 123941406.89,
+    "fuelLevel": 57.05,
+    "totalRuntime": 8352166128.49,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-06T13:22:26.302020",
+    "odometer": 123948460.68,
+    "fuelLevel": 56.57,
+    "totalRuntime": 8352166552.33,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-06T13:29:36.501034",
+    "odometer": 123956456.63,
+    "fuelLevel": 56.14,
+    "totalRuntime": 8352166982.53,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-06T13:34:14.832517",
+    "odometer": 123960118.84,
+    "fuelLevel": 55.95,
+    "totalRuntime": 8352167260.86,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-06T13:42:49.096713",
+    "odometer": 123960118.84,
+    "fuelLevel": 55.88,
+    "totalRuntime": 8352167775.13,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-06T13:44:51.119562",
+    "odometer": 123962880.04,
+    "fuelLevel": 55.75,
+    "totalRuntime": 8352167897.15,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-06T13:55:53.130605",
+    "odometer": 123973330.2,
+    "fuelLevel": 55.28,
+    "totalRuntime": 8352168559.16,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-06T14:01:16.696664",
+    "odometer": 123973330.2,
+    "fuelLevel": 55.28,
+    "totalRuntime": 8352168559.16,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-06T14:09:14.437962",
+    "odometer": 123973330.2,
+    "fuelLevel": 55.28,
+    "totalRuntime": 8352168559.16,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-06T14:15:24.971924",
+    "odometer": 123973330.2,
+    "fuelLevel": 55.28,
+    "totalRuntime": 8352168559.16,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-06T14:23:35.852918",
+    "odometer": 123982358.16,
+    "fuelLevel": 54.72,
+    "totalRuntime": 8352169050.04,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-06T14:28:02.675726",
+    "odometer": 123988501.53,
+    "fuelLevel": 54.39,
+    "totalRuntime": 8352169316.87,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-06T14:34:20.994858",
+    "odometer": 123992957.37,
+    "fuelLevel": 54.14,
+    "totalRuntime": 8352169695.19,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-06T14:44:21.294451",
+    "odometer": 124006784.28,
+    "fuelLevel": 53.3,
+    "totalRuntime": 8352170295.48,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-06T14:50:48.091375",
+    "odometer": 124011723.4,
+    "fuelLevel": 53.08,
+    "totalRuntime": 8352170682.28,
+    "is_anomaly": 0
+  },
+  {
+    "vehicleId": "test_vehicle_json",
+    "messageTimestamp": "2024-01-06T15:00:48.091375",
+    "odometer": 124011723.4,
+    "fuelLevel": 33.08,
+    "totalRuntime": 8352170682.28,
+    "is_anomaly": 1
+  }
+]
